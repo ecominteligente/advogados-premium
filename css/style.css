@@ -2671,7 +2671,7 @@ button:focus {
   font-size: 13px;
   line-height: 26px;
   color: #999;
-  border: 1px solid #eeeeee;
+  border: 1px solid #cecbcb;
   font-family: "Raleway", sans-serif;
   border-radius: 0px;
   padding-left: 20px;
@@ -4939,7 +4939,7 @@ h6 {
     /* Reduz o espaço de todas as seções principais */
     section, .section_gap, .section_gap_top {
         padding-top: 40px !important;
-        padding-bottom: 40px !important;
+        padding-bottom: 10px !important;
     }
 
     /* Ajuste específico para a área de serviços que você marcou */
